@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulário</title>
+</head>
+<style>
+  #cadastrar {
+    background-color: rgb(71, 123, 219);
+    color: white;
+  }
+</style>
+<body>
+  <form>
+
+  <label for="nome">Nome:</label>
+  <input type="text" id="nome" name="nome"><br>
+  
+  <hr>
+
+  <label for="email">E-mail:</label>
+  <input type="text" id="email" name="email">
+
+  <hr>
+
+  <label for="senha">Senha:</label>
+  <input type="password" id="senha" name="senha">
+
+  <hr>
+  
+  <label for="idade">Idade:</label>
+<select id="idade" name="idade">
+  <option value="criança">1 a 10</option>
+  <option value="adolescente">11 a 20</option>
+  <option value="adulto">21 a 59</option>
+  <option value="idoso">60 a 100</option>
+</select><br>
+
+  <hr>
+
+  <label for="tel">Telefone:</label>
+  <input type="tel" id="tel" name="tel">
+
+  <hr>
+
+  <label for="url">Site:</label>
+  <input type="url" id="site" name="site"><br>
+
+  <hr>
+
+  <label for="datanasc:">Data de nascimento:</label>
+  <input type="date" id="datanasc" name="datanasc">
+
+  <hr>
+
+  <label for="hrpref">Hora preferida:</label>
+  <input type="time" id="hrpref" name="hrpref"><br>
+
+  <hr>
+
+  <label for="datahora">Data e hora:</label>
+  <input type="datetime-local" name="datahora" id="datahora">
+
+  <hr>
+
+  <label for="corfav">Cor favorita:</label>
+  <input type="color" name="corfav" id="corfav">
+
+  <hr>
+
+  <label for="nivel">Nível de satisfação:</label>
+  <input type="range" name="nivel" id="nivel">
+
+  <hr>
+
+  <label for="interesses">Interesses:</label>
+  <input type="checkbox" name="interesse1" id="interesse1" value="interesses">
+  <label for="interesse1">Ler</label>
+  <input type="checkbox" name="interesse2" id="interesse2" value="interesses">
+  <label for="interesse2">Ouvir música</label>
+  <input type="checkbox" name="interesse3" id="interesse3" value="interesses">
+  <label for="interesse3">Programar</label>
+
+  <hr>
+
+    <label for="sexo">Sexo:</label>
+<select id="sexo" name="sexo">
+  <option value="masc">Masculino</option>
+  <option value="fem">Feminino</option>
+  <option value="outro">Outro</option>
+</select>
+
+  <hr>
+  
+  <label for="obs">Observações:</label>
+  <input type="text" name="obs" id="obs">
+
+  <hr>
+
+  <label for="ftperfil">Foto de perfil:</label>
+  <input type="file" name="ftperfil" id="ftperfil">
+
+  <hr>
+
+  <input type="button" value="Cadastrar" id="cadastrar">
+  <input type="button" value="Limpar">
+
+  </form>
+</body>
+</html>
